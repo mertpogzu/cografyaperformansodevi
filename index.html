@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>GAP Bölgesi: Fırat ile Dicle’nin Dokuz İli</title>
+<meta name="claude:search" content="Güneydoğu Anadolu Projesi (GAP) hakkında coğrafya ödevi sitesi. Üç boyutlu, etkileşimli il haritasında fareyle bir ile gelince o ilin doğal, beşeri ve ekonomik özellikleri sağ altta görünür. Türkiye haritası, bölge tanıtımı, eğitim sayfası olarak düşünülebilir.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0e6;--ink:#10303a;--mute:#4d6a70;--line:#b9c6bd;--panel:#fbfaf3;--acc:#b5532f;--side:#0b2128;--sh:rgba(16,48,58,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d2830;--ink:#f1ecde;--mute:#9db5b5;--line:#2a4f58;--panel:#143a44;--acc:#eda25e;--side:#061519;--sh:rgba(0,0,0,.6)}}
+:root[data-theme="dark"]{--bg:#0d2830;--ink:#f1ecde;--mute:#9db5b5;--line:#2a4f58;--panel:#143a44;--acc:#eda25e;--side:#061519;--sh:rgba(0,0,0,.6)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;line-height:1.05;margin:0}
+header{max-width:1100px;margin:0 auto;padding:12vh 24px 40px}
+h1{font-size:clamp(2.6rem,8vw,6rem);font-weight:700;letter-spacing:-.03em;max-width:12ch}
+.lead{max-width:60ch;font-size:1.15rem;color:var(--mute);margin:24px 0 0}
+.cols{max-width:1100px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.cols section{padding:8px 28px;border-left:2px solid var(--line)}.cols section:first-child{border-left-color:var(--acc)}
+.cols section:first-child{padding-left:20px}
+h2{font-size:1.7rem;margin-bottom:12px}.cols p{margin:0;max-width:44ch}
+.map{position:relative;min-height:100vh;max-width:1200px;margin:60px auto 0;padding:40px 24px 220px;overflow:hidden}
+.map h2{font-size:clamp(1.8rem,4vw,3rem);max-width:16ch}.map>p{color:var(--mute);max-width:46ch}
+.stage{perspective:1500px;width:min(100%,900px);margin:0 auto;padding-top:40px}
+.board{position:relative;aspect-ratio:750/422;transform-style:preserve-3d;transform:rotateX(52deg) rotateZ(-10deg) scale(.92)}
+.prov,.hit{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}
+.prov{transition:transform .28s cubic-bezier(.3,1.4,.5,1)}.prov.on{transform:translateZ(34px)}
+.prov svg,.hit svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.side path{fill:var(--side);stroke:var(--side);stroke-width:1.2;stroke-linejoin:round}
+.top path{stroke:var(--bg);stroke-width:1.5;stroke-linejoin:round;transition:filter .2s}.prov.on .top path{filter:brightness(1.12) saturate(1.1)}
+.top text{font:700 15px "Bricolage Grotesque",sans-serif;fill:#10303a;text-anchor:middle;paint-order:stroke;stroke:rgba(255,255,255,.55);stroke-width:3px}
+.hit path{fill:transparent;pointer-events:all;cursor:pointer;outline:none}
+#info{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 32px));background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--c,var(--acc));border-radius:6px;padding:18px 20px;box-shadow:0 18px 50px var(--sh);opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s;z-index:5;max-height:70vh;overflow:auto}
+#info.show{opacity:1;transform:none}
+#info h3{font-size:1.7rem}#info .tag{color:var(--mute);margin:4px 0 12px;font-size:.95rem}
+#info dt{font-weight:600;color:var(--acc);margin-top:10px}#info dd{margin:2px 0 0;font-size:.95rem;line-height:1.5}
+footer{max-width:1100px;margin:0 auto;padding:40px 24px;color:var(--mute);font-size:.9rem}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:24px}.cols section{padding:4px 0 4px 18px}.board{transform:rotateX(45deg) rotateZ(-6deg)}.map{padding-bottom:300px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><h1>GAP: Fırat ile Dicle’nin dokuz ili</h1>
+<p class="lead">Güneydoğu Anadolu Projesi, Türkiye’nin yaklaşık 75 bin km²’lik bir bölümünü kapsayan bir kalkınma projesidir. Adıyaman, Batman, Diyarbakır, Gaziantep, Kilis, Mardin, Siirt, Şanlıurfa ve Şırnak’ı içine alır. Aşağıda bölgenin genel özellikleri, ardından üç boyutlu haritada her ilin kendi özellikleri var.</p></header>
+<div class="cols">
+<section><h2>Doğal özellikler</h2><p>Bölgenin büyük kısmında karasal iklim hüküm sürer: yazlar çok sıcak ve kurak, kışlar soğuk ve kar yağışlıdır. Türkiye’de buharlaşma en çok burada yaşanır. Gaziantep ve Kilis çevresinde Akdeniz iklimine geçiş görülür. Arazi; Mardin–Şanlıurfa platoları, Harran gibi geniş ovalar ve Güneydoğu Toroslar’dan oluşur. Fırat ve Dicle bölgeyi baştan sona geçer.</p></section>
+<section><h2>Beşeri özellikler</h2><p>Dokuz ilde yaklaşık 9 milyon kişi yaşar. Gaziantep, Şanlıurfa ve Diyarbakır en kalabalık illerdir. Nüfus genç ve hızlı artar; kentleşme sürerken kırsal nüfus da hâlâ yüksektir. Bölge hem göç veren hem göç alan bir geçiş alanıdır. Mardin, Şanlıurfa ve Adıyaman’da binlerce yıllık yerleşim katmanları bulunur.</p></section>
+<section><h2>Ekonomik özellikler</h2><p>GAP kapsamında Fırat ve Dicle üzerinde 22 baraj ve 19 hidroelektrik santral planlandı; Atatürk Barajı bunların en büyüğüdür. Sulama sayesinde pamuk, buğday, mercimek ve fıstık üretimi arttı. Batman ve Adıyaman’da petrol çıkarılır; Gaziantep tekstil, halı ve gıda sanayisiyle bölgenin sanayi merkezidir.</p></section>
+</div>
+<section class="map" id="map"><h2>Haritada bir ilin üzerine gelin</h2><p>Fareyle bir ile gidince il yükselir, sağ altta özellikleri görünür. Telefonda ile dokunun.</p>
+<div class="stage"><div class="board" id="board"></div></div></section>
+<aside id="info" aria-live="polite"></aside>
+<footer>Kaynak: Türkiye Cumhuriyeti Kalkınma Ajansları ve GAP Bölge Kalkınma İdaresi’nin genel bilgileri ile ödev belgesi. Nüfus ve rakamlar yaklaşıktır.</footer>
+<script>
+var P={"adiyaman":{"d":"M291 136L285 136L284 132L282 143L263 152L234 153L228 149L228 143L231 140L229 136L224 135L214 138L189 153L192 164L191 174L172 180L157 178L151 182L133 187L120 198L120 210L141 219L150 216L158 216L171 220L180 229L185 231L192 231L198 224L205 222L218 222L232 210L250 204L251 198L263 190L265 174L272 164L282 156L294 154L292 153Z","c":[206,186]},"diyarbakir":{"d":"M502 100L497 96L497 85L489 77L484 76L468 86L455 91L417 89L415 99L409 105L371 106L354 103L349 111L340 118L324 118L310 123L302 123L294 119L285 123L284 137L292 137L295 139L293 158L315 162L333 178L343 179L354 189L355 210L357 214L362 215L373 210L389 213L406 202L413 202L415 200L415 195L420 188L433 188L440 193L466 192L469 189L469 186L465 182L465 175L472 170L481 146L482 114L488 105Z","c":[400,145]},"batman":{"d":"M516 96L508 97L503 105L495 105L487 111L484 122L484 150L475 173L468 178L469 182L472 184L472 191L469 195L478 207L480 214L514 213L526 200L545 192L532 193L531 181L512 181L501 173L501 167L506 164L507 159L520 154L526 137L526 123L522 101Z","c":[501,161]},"siirt":{"d":"M505 170L513 176L534 177L536 180L535 189L547 188L551 193L558 196L586 197L591 195L605 179L612 175L626 174L632 178L650 180L654 168L649 158L639 157L632 162L626 162L619 156L596 149L583 139L576 137L567 141L563 146L547 145L530 141L523 157L514 161Z","c":[575,167]},"sirnak":{"d":"M699 198L658 193L646 185L631 184L623 179L618 179L608 184L601 193L590 202L556 201L554 221L550 225L535 228L535 241L539 246L547 246L549 249L549 264L551 265L575 261L582 258L591 246L597 246L605 250L611 268L624 268L630 262L635 246L644 239L654 240L666 247L674 241L683 241L698 248L694 241L696 208Z","c":[618,223]},"mardin":{"d":"M358 219L364 236L380 268L383 283L387 289L392 291L401 286L404 282L424 276L429 271L437 268L461 267L487 274L501 272L512 273L543 266L545 254L543 250L535 250L531 244L530 227L532 223L548 220L550 218L550 210L552 206L546 197L542 197L528 203L519 216L508 218L479 218L472 204L466 197L441 198L433 193L424 192L421 193L420 200L416 206L406 207L402 212L395 216L376 215L366 219Z","c":[452,239]},"sanliurfa":{"d":"M384 294L376 282L373 266L352 221L349 210L349 193L341 185L333 185L310 166L294 165L288 161L281 163L271 175L269 192L266 196L257 201L257 207L255 209L233 216L219 228L202 229L193 237L173 234L161 249L160 258L164 275L177 290L177 297L179 299L193 293L213 295L227 301L233 309L245 319L277 318L294 323L352 311L372 302Z","c":[280,254]},"gaziantep":{"d":"M174 229L172 229L171 226L158 221L143 223L139 225L139 234L137 237L93 247L82 258L72 257L69 244L65 243L53 252L44 264L35 270L27 290L38 300L44 303L53 304L63 296L66 296L72 285L76 282L91 281L98 286L103 300L119 307L123 312L126 321L130 321L145 313L161 311L163 308L173 303L173 296L168 285L160 279L156 263L156 252L159 243L165 235Z","c":[111,273]},"kilis":{"d":"M60 305L60 307L75 312L90 324L103 323L116 325L121 323L116 311L102 305L97 300L94 288L88 285L77 287L72 297Z","c":[91,307]}};
+var D={
+adiyaman:{n:"Adıyaman",c:"#d98b86",t:"Nemrut’un ve Atatürk Barajı’nın ili",d:"Güneydoğu Toroslar’ın eteğinde, Fırat kıyısında yer alır. Kışlar soğuk, yazlar sıcaktır; Atatürk Barajı gölü ilin iklimini yumuşatır.",b:"Nüfusu yaklaşık 600 bin. Nemrut Dağı’ndaki Kommagene kalıntıları UNESCO Dünya Mirası’dır.",e:"Buğday, tütün ve pamuk yetişir. Petrol çıkarılır, çimento sanayisi vardır; Nemrut turizmi önemli gelir sağlar."},
+batman:{n:"Batman",c:"#e6d36a",t:"Türkiye’nin petrol kenti",d:"Dicle ve Batman Çayı çevresinde, yarı kurak bir iklimde yer alır. Yüzölçümü bakımından GAP’ın küçük illerindendir.",b:"Nüfusu yaklaşık 600 bin. Hasankeyf’in tarihî yapıları Ilısu Barajı nedeniyle Yeni Hasankeyf’e taşındı.",e:"Raman ve Garzan petrol sahaları ile Batman Rafinerisi ilin ekonomisini belirler; tarım ve hayvancılık ikinci plandadır."},
+diyarbakir:{n:"Diyarbakır",c:"#d9784f",t:"Dicle kıyısında bazalt surların kenti",d:"Karacadağ’ın bazalt platosu ile Dicle Vadisi arasındadır. Karasal iklim sert yaşanır: yazlar çok sıcak, kışlar soğuktur.",b:"Nüfusu yaklaşık 1,8 milyon; Dicle bölümünün en büyük kentidir. Diyarbakır Surları ve Hevsel Bahçeleri UNESCO listesindedir.",e:"Buğday, mercimek ve karpuz yetişir; hayvancılık önemlidir. Dicle ve Kralkızı barajları sulama ve enerji sağlar."},
+gaziantep:{n:"Gaziantep",c:"#5f86b0",t:"GAP’ın sanayi ve gastronomi merkezi",d:"Akdeniz ile karasal iklim arasındaki geçiş bölgesindedir; diğer illerden daha çok yağış alır. Fırat’ın Birecik kesimi ilin doğusundadır.",b:"Nüfusu 2 milyonun üzerinde; Şanlıurfa ile birlikte bölgenin en kalabalık ilidir. Zeugma Mozaik Müzesi ve UNESCO gastronomi şehri unvanı ile bilinir.",e:"Tekstil, halı, makine ve gıda sanayisi güçlüdür. Antep fıstığı ve zeytin başlıca tarım ürünleridir."},
+kilis:{n:"Kilis",c:"#b076a0",t:"GAP’ın en küçük ili",d:"Akdeniz iklimine geçiş görülen, zeytinliklerle kaplı alçak tepelik bir alandır. Suriye sınırına komşudur.",b:"Nüfusu yaklaşık 150 bin; il merkezi ilin en büyük yerleşimidir. Oylum Höyük bölgenin eski yerleşimlerindendir.",e:"Zeytin ve zeytinyağı ile üzüm ilin başlıca ürünleridir; sınır ticareti ve küçük sanayi ekonomiyi destekler."},
+mardin:{n:"Mardin",c:"#a0b44a",t:"Taş mimarisi ve geniş ovasıyla Mezopotamya kapısı",d:"Kuzeyde Mardin Eşiği’nin yamaçları, güneyde Mezopotamya’ya açılan Kızıltepe Ovası vardır. Güneye gidildikçe iklim daha kurak ve sıcak olur.",b:"Nüfusu yaklaşık 870 bin. Taş yapılar, Deyrulzafaran Manastırı ve Dara Antik Kenti kültür turizmini çeker.",e:"Ovada buğday, arpa, mercimek ve pamuk yetişir. El sanatları, özellikle telkari, tanınmıştır; Ilısu Barajı enerji üretir."},
+siirt:{n:"Siirt",c:"#e0a23a",t:"Fıstığı ve battaniyesiyle ünlü il",d:"Dağlık bir yüzeye sahiptir; Botan Çayı ilin ana akarsuyudur. Yükseklik arttıkça yağış ve kar artar.",b:"Nüfusu yaklaşık 330 bin; nüfus yoğunluğu GAP ortalamasının altındadır. Kentin yerleşimi tarihî kervan yolları üzerindedir.",e:"Siirt fıstığı, bal ve hayvancılık öne çıkar. Siirt battaniyesi coğrafi işaretlidir; Madenköy’de bakır çıkarılır."},
+sirnak:{n:"Şırnak",c:"#3fae7e",t:"Cudi ve Gabar dağlarının ili",d:"Dağlık bir il. Cudi ve Gabar dağları ile Dicle Vadisi ile Cizre Ovası’nı ayırır; ovada yazlar çok sıcaktır.",b:"Nüfusu yaklaşık 560 bin. Habur Sınır Kapısı Irak ile ticaretin ana geçididir.",e:"Cizre Ovası’nda tarım yapılır. Silopi’de asfaltit kömürü, Gabar’da petrol çıkarılır; hayvancılık ve sınır ticareti önemlidir."},
+sanliurfa:{n:"Şanlıurfa",c:"#33b5bd",t:"Göbeklitepe’nin ve Harran Ovası’nın ili",d:"GAP’ın en büyük ilidir. Fırat üzerindeki Atatürk Barajı, Şanlıurfa Tüneli ile suyu kurak Harran Ovası’na taşır; il Türkiye’de en sıcak yazlardan birine sahiptir.",b:"Nüfusu 2 milyonun üzerinde. Göbeklitepe (yaklaşık 11.500 yıllık) UNESCO listesindedir; Balıklıgöl ve Harran inanç ve kültür turizmini çeker.",e:"Sulama ile Türkiye’nin önde gelen pamuk üreticilerinden biri oldu; buğday, mercimek ve fıstık da yetişir. Tekstil ve gıda sanayisi gelişiyor."}
+};
+var board=document.getElementById('board'),info=document.getElementById('info'),NS='http://www.w3.org/2000/svg',H=34,N=9,hits=document.createElement('div');hits.className='hit';
+function svg(cls,inner,z){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 750 422');s.setAttribute('class',cls);s.style.transform='translateZ('+z+'px)';s.innerHTML=inner;return s}
+Object.keys(P).forEach(function(k){
+ var p=P[k],el=document.createElement('div');el.className='prov';el.id='p-'+k;
+ for(var i=0;i<N;i++)el.appendChild(svg('side','<path d="'+p.d+'"/>',(i*H/N).toFixed(1)));
+ el.appendChild(svg('top','<path d="'+p.d+'" fill="'+D[k].c+'"/><text x="'+p.c[0]+'" y="'+(p.c[1]+5)+'">'+D[k].n+'</text>',H));
+ board.appendChild(el);
+ var h=svg('', '<path tabindex="0" role="button" aria-label="'+D[k].n+'" d="'+p.d+'"/>',0);h.style.pointerEvents='none';hits.appendChild(h);
+ var hp=h.firstChild;
+ ['pointerenter','focus'].forEach(function(ev){hp.addEventListener(ev,function(){show(k)})});
+ hp.addEventListener('click',function(){show(k)});
+});
+board.appendChild(hits);
+var cur=null;
+function show(k){
+ if(cur)document.getElementById('p-'+cur).classList.remove('on');
+ cur=k;document.getElementById('p-'+k).classList.add('on');
+ var d=D[k];info.style.setProperty('--c',d.c);
+ info.innerHTML='<h3>'+d.n+'</h3><div class="tag">'+d.t+'</div><dl><dt>Doğal</dt><dd>'+d.d+'</dd><dt>Beşeri</dt><dd>'+d.b+'</dd><dt>Ekonomik</dt><dd>'+d.e+'</dd></dl>';
+ info.classList.add('show');
+}
+board.addEventListener('pointerleave',function(){if(cur){document.getElementById('p-'+cur).classList.remove('on');cur=null}info.classList.remove('show')});
+</script></body></html>
